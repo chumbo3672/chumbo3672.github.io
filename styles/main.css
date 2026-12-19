@@ -77,8 +77,7 @@ img{
 
 #container{
     background-color: #fcfcf6;
-    width: 90%;          /* Or a fixed width like 800px */
-    /* max-width: 1200px;   /* Prevents it from getting too wide on large screens */
+    width: 90%;        
     margin: auto;
 }
 
@@ -87,7 +86,7 @@ img{
     margin: auto;
     margin-top: 25px;
     display: flex;
-    justify-content: space-between; /* Pushes items to opposite edges */
+    justify-content: space-between; 
     align-items: baseline;
     a:hover {color: #2B6AFE;}
     a.active {color: #2B6AFE;}
@@ -113,7 +112,7 @@ img{
     margin: auto;
     margin-top: 400px;
     display: flex;
-    justify-content: space-between; /* Pushes items to opposite edges */
+    justify-content: space-between;
     align-items: last baseline;
 }
 
@@ -345,6 +344,8 @@ transform: translate(-20px, -50px);
     #topbar {
         flex-direction: row;
         align-items: center;
+        a.hover {color: #000000;}
+        a.active {color: #000000;}
         gap: 0;
     }
 
@@ -430,16 +431,10 @@ transform: translate(-20px, -50px);
         background-color: #2B6AFE;
         z-index: 1000;
         flex-direction: column;
-        justify-content: center; /* Centers links vertically */
-        align-items: center;     /* Centers links horizontally */
+        justify-content: center;
+        align-items: center;
     }
 
-	#topbar {
-		a.active {#000000}
-		a.hover {#000000}
-	}
-	
-	
     #nav.open {
         display: flex;
     }
@@ -450,6 +445,7 @@ transform: translate(-20px, -50px);
         flex-direction: column;
         align-items: center;
         gap: 40px;
+        
     }
 
     #hook {
@@ -494,6 +490,10 @@ transform: translate(-20px, -50px);
         align-items: center;
     }
 
+    #main p{
+        width: 300px;
+    }
+}
     #main p{
         width: 300px;
     }
