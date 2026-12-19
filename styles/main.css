@@ -434,6 +434,12 @@ transform: translate(-20px, -50px);
         align-items: center;     /* Centers links horizontally */
     }
 
+	#topbar {
+		a.active {#000000}
+		a.hover {#000000}
+	}
+	
+	
     #nav.open {
         display: flex;
     }
@@ -444,8 +450,6 @@ transform: translate(-20px, -50px);
         flex-direction: column;
         align-items: center;
         gap: 40px;
-		a.hover {color: #000000;}
-        a.active {color: #000000;}
     }
 
     #hook {
