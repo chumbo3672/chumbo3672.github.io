@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--google font styles-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Righteous&display=swap" rel="stylesheet">
+
+    <link href="styles/main.css" rel="stylesheet">
+
+    <title>portfolio - chumbo3672</title>
+
+
+
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div id="topbar">
+            <div id="header">
+                <h1>
+                    <a href="_template.html" class="active">chumbo</a>
+                </h1>
+            </div>
+
+            <button id="menu-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+            </button>
+
+            <div id="nav">
+                <h1>
+                    <a href="about.html">about</a>
+                 
+                    <a href="portfolio.html">portfolio</a>
+                 
+                    <a href="contact.html">contact</a>
+                </h1>
+            </div>
+
+        </div>
+
+        <div id="portfoliomain">
+           <h3>come check out my</h3>
+           <h1>works</h1> 
+        </div>
+
+            <div id="project1">
+                <div id="text">
+                <h3>project 1</h3>
+                <p style="width: 250px;">This is a project I’ve done for some reason and I did it in this one specific way for these specific reasons and this is what I learned from the experience.</p>
+                </div>
+                <img src="images/p1.png" style="width: 30vw;">
+            </div>
+            <div id="project2">
+                <div id="text">
+                <h3>project 2</h3>
+                <p style="width: 250px;">This is a project I’ve done for some reason and I did it in this one specific way for these specific reasons and this is what I learned from the experience.</p>
+                </div>
+                <img src="images/p2.png" style="width: 30vw;">
+            </div>
+            <div id="project3">
+                <div id="text">
+                <h3>project 3</h3>
+                <p style="width: 250px;">This is a project I’ve done for some reason and I did it in this one specific way for these specific reasons and this is what I learned from the experience.</p>
+                </div>
+                <img src="images/p3.png" style="width: 30vw;">
+            </div>
+    </div>
+    <div id="footer">
+            <h1>chumbo3672</h1>
+            <p>&copy; 2026 chumbo3672. All Rights Reserved.</p>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav');
+
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+    </script>
+
+</body>
