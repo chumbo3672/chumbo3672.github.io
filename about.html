@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--google font styles-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Righteous&display=swap" rel="stylesheet">
+
+    <link href="styles/main.css" rel="stylesheet">
+
+    <title>about - chumbo3672</title>
+
+
+
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div id="topbar">
+            <div id="header">
+                <h1>
+                    <a href="index.html" class="active">chumbo</a>
+                </h1>
+            </div>
+
+            <button id="menu-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+            </button>
+
+            <div id="nav">
+                <h1>
+                    <a href="about.html">about</a>
+                 
+                    <a href="portfolio.html">portfolio</a>
+                 
+                    <a href="contact.html">contact</a>
+                </h1>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="aboutmain">
+
+        <img src="images/headshot.png">
+
+        <div id="intro">
+            <h3>hey, i'm adrian</h3>
+            <p>And making things always felt like the easiest way to express myself and organize the messiness in my head. As I’ve grown, I’ve taken this idea and applied it to design. For me, design is a way for me to bridge ideas between people. I’ve never been very good with words, so I want to create meaningful connections and community between people with what I make.</p>
+        </div>
+
+        <div id="notes">
+            <div id="skills">
+            <h3>skills</h3>
+            <ul>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>After Effects</li>
+                <li>InDesign</li>
+                <li>Figma</li>
+                <li>Photography</li>
+            </ul>
+            </div>
+            
+            <h3>education</h3>
+            <p><b>Advanced Diploma of Graphic Design</b></p>
+            <p>George Brown Polytechnic 2026-2028</p>
+        </div>
+
+    </div>
+
+    <div id="footer">
+            <h1>chumbo3672</h1>
+            <p>&copy; 2026 chumbo3672. All Rights Reserved.</p>
+    </div> <!--end footer here-->
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav');
+
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+    </script>
+
+</body>

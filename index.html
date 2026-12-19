@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--google font styles-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Righteous&display=swap" rel="stylesheet">
+
+    <link href="styles/main.css" rel="stylesheet">
+
+    <title>home - chumbo3672</title>
+
+
+
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div id="topbar">
+            <div id="header">
+                <h1>
+                    <a href="index.html" class="active">chumbo</a>
+                </h1>
+            </div>
+
+            <button id="menu-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+            </button>
+
+            <div id="nav">
+                <h1>
+                    <a href="about.html">about</a>
+                 
+                    <a href="portfolio.html">portfolio</a>
+                 
+                    <a href="contact.html">contact</a>
+                </h1>
+            </div>
+
+        </div>
+
+        <div id="hook">
+            <div id="hi">
+            <h2>hello, i do <br> graphic design</h2>
+            </div>
+
+            <div id="and">
+            <p>and some other stuff too.</p>
+           </div>
+        </div>
+
+        <div id="banner">
+        <h1 style="font-size: 25vw;">chumbo</h1>
+        </div>
+
+        <div id="main">
+            <div id="who am i">
+                <h3>who am i???</h3>
+        
+                <p>My name is Adrian Fevlo, and I’m a Toronto-based Graphic Designer. I have a love for (mostly) all things creative and I let that fuel everything I make. I’ve been a creative since as long as I can remember, and I instantly fell in love with Graphic Design when I started it in freshman year of highschool.</p>
+            </div>
+
+            <div id="wahat do i do">
+                <h3>what do i do???</h3>
+
+                <p>I love turning ideas into reality, and I’ve always been attached to technology, so graphic design always felt natural to me. Besides graphic design, I like to immerse myself in different stories, games, and music. I also like doing photography and music as a hobby, and I find that doing creative things just for fun help inform my designs later.</p>
+            </div>
+            </div> <!--end main div-->
+        
+            <div id="home-splash" style="margin-top: -200px;">
+                <img src="images/home splash.png" alt="Home Splash" style="width: 110vw; max-width: none; height: auto; position: relative; transform: translateX(-9%); display: block;">
+            </div>
+
+            <div id="CTA">
+                <h3>come check out my projects!</h3>
+                <h1><a href="portfolio.html">portfolio</a></h1>
+
+            </div>
+
+            <div id="projects">
+                <img src="images/p1.png">
+                <img src="images/p2.png">
+                <img src="images/p3.png">
+            </div>
+
+    </div> <!--end container div-->
+
+    <div id="footer">
+            <h1>chumbo3672</h1>
+            <p>&copy; 2026 chumbo3672. All Rights Reserved.</p>
+    </div> <!--end footer here-->
+
+</body>
+
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav');
+
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+    </script>
+
+</html>
